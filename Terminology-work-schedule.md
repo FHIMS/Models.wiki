@@ -1,5 +1,5 @@
 | Domain        | Status        | Status Date  |
-| ------------- |:-------------:| -----:|
+| ------------- |-------------|:-----:|
 | Adverse Event Reporting | Tabled pending stakeholder identification |   | 
 | Allergies | Published |  | 
 | Assessment |  |  | 
